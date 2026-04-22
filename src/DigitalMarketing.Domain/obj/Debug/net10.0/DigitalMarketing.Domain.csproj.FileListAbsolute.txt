@@ -1,0 +1,13 @@
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/bin/Debug/net10.0/DigitalMarketing.Domain.deps.json
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/bin/Debug/net10.0/DigitalMarketing.Domain.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/bin/Debug/net10.0/DigitalMarketing.Domain.pdb
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.csproj.AssemblyReference.cache
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.AssemblyInfoInputs.cache
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.AssemblyInfo.cs
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.csproj.CoreCompileInputs.cache
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.sourcelink.json
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/refint/DigitalMarketing.Domain.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/DigitalMarketing.Domain.pdb
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Domain/obj/Debug/net10.0/ref/DigitalMarketing.Domain.dll

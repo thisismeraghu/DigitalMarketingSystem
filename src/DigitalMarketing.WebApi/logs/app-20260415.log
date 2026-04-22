@@ -1,0 +1,9 @@
+2026-04-15 20:29:33.556 +05:30 [WRN] The property 'Ad.ExternalIds' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2026-04-15 20:29:33.577 +05:30 [WRN] The property 'Ad.Platforms' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2026-04-15 20:29:33.834 +05:30 [INF] Digital Marketing API starting up...
+2026-04-15 20:29:33.836 +05:30 [INF] AdStatsSyncJob started. Syncing every 15 minutes
+2026-04-15 20:30:52.422 +05:30 [WRN] The property 'Ad.ExternalIds' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2026-04-15 20:30:52.443 +05:30 [WRN] The property 'Ad.Platforms' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2026-04-15 20:30:52.632 +05:30 [INF] Digital Marketing API starting up...
+2026-04-15 20:30:52.634 +05:30 [INF] AdStatsSyncJob started. Syncing every 15 minutes
+2026-04-15 20:31:48.084 +05:30 [WRN] Failed to determine the https port for redirect.

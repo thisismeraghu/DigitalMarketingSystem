@@ -1,0 +1,16 @@
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.csproj.AssemblyReference.cache
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.AssemblyInfoInputs.cache
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.AssemblyInfo.cs
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.csproj.CoreCompileInputs.cache
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.sourcelink.json
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/bin/Debug/net10.0/DigitalMarketing.Application.deps.json
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/bin/Debug/net10.0/DigitalMarketing.Application.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/bin/Debug/net10.0/DigitalMarketing.Application.pdb
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/bin/Debug/net10.0/DigitalMarketing.Domain.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/bin/Debug/net10.0/DigitalMarketing.Domain.pdb
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalM.C439A5C1.Up2Date
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/refint/DigitalMarketing.Application.dll
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/DigitalMarketing.Application.pdb
+/Users/raghuks/Workspace/Projects/DMS/src/DigitalMarketing.Application/obj/Debug/net10.0/ref/DigitalMarketing.Application.dll

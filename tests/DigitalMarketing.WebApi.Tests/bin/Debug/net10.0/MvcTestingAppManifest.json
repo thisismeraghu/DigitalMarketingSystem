@@ -1,0 +1,6 @@
+{
+  "DigitalMarketing.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/raghuks\/Workspace\/Projects\/DMS\/src\/DigitalMarketing.Application",
+  "DigitalMarketing.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/raghuks\/Workspace\/Projects\/DMS\/src\/DigitalMarketing.Domain",
+  "DigitalMarketing.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/raghuks\/Workspace\/Projects\/DMS\/src\/DigitalMarketing.Infrastructure",
+  "DigitalMarketing.WebApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/raghuks\/Workspace\/Projects\/DMS\/src\/DigitalMarketing.WebApi"
+}
